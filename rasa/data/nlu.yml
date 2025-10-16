@@ -1,0 +1,71 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hola
+    - hey
+    - buenos días
+    - buenas tardes
+    - buenas noches
+    - hi
+    - hello
+
+- intent: goodbye
+  examples: |
+    - adiós
+    - bye
+    - hasta luego
+    - nos vemos
+    - goodbye
+    - see you
+
+- intent: affirm
+  examples: |
+    - sí
+    - si
+    - claro
+    - de acuerdo
+    - por supuesto
+    - sí, quiero
+    - ok
+    - yes
+    - correcto
+
+- intent: deny
+  examples: |
+    - no
+    - no gracias
+    - no quiero
+    - para
+    - eso es todo
+    - nada más
+    - no, gracias
+    - nop
+    - negativo
+
+- intent: inform_code
+  examples: |
+    - GV2G454
+    - LC1D12F7
+    - LC1D25M7
+    - código GV2G454
+    - buscar LC1D12F7
+    - [GV2G454]
+    - dame LC1D25M7
+  # agregando 2 intenciones
+- intent: deny_add_to_quote
+  examples: |
+    - no quiero agregar
+    - no deseo agregar
+    - no, ese no
+    - no, gracias
+    - no lo agregues
+
+- intent: deny_finish_quote
+  examples: |
+    - no
+    - no quiero agregar otro
+    - ya no
+    - eso es todo
+    - nada más

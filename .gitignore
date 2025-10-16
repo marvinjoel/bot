@@ -1,0 +1,15 @@
+.idea
+
+.env
+rasa/models/
+.rasa
+src/__pycache__/
+src/bot/__pycache__/
+src/whatsapp/__pycache__/
+src/storage/__pycache__/
+
+tests/__pycache__/
+
+src/credentials.json
+#entornovirtual
+venbot/

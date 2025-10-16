@@ -1,0 +1,45 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - affirm
+  - deny
+  - deny_add_to_quote #agregado
+  - deny_finish_quote #agregado
+  - inform_code
+
+
+entities:
+  - product_code
+
+slots:
+  quoted_products:
+    type: list
+    influence_conversation: false
+    mappings:
+      - type: custom
+  last_product:
+    type: any
+    influence_conversation: false
+    mappings:
+      - type: custom
+
+actions:
+  - action_consult_product
+  - action_add_to_quote
+  - action_generate_quote
+
+responses:
+  utter_greet:
+    - text: "¡Hola! Por favor, indícame el código del producto que deseas cotizar."
+  utter_ask_add_to_quote:
+    - text: "¿Deseas agregar este producto a la cotización? (sí/no)"
+  utter_ask_another_product:
+    - text: "Producto agregado. ¿Deseas agregar otro producto? (sí/no)"
+  utter_goodbye:
+    - text: "¡Hasta luego!"
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

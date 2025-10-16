@@ -1,0 +1,32 @@
+version: "3.1"
+
+rules:
+- rule: Say goodbye when user says goodbye
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- rule: Generar cotización cuando usuario dice no a otro producto
+  steps:
+  - action: utter_ask_another_product
+  - intent: deny
+  - action: action_generate_quote
+
+- rule: Usuario no desea agregar el producto
+  steps:
+  - action: utter_ask_add_to_quote
+  - intent: deny_add_to_quote
+  - action: utter_greet
+
+- rule: Usuario no desea agregar más productos
+  steps:
+  - action: utter_ask_another_product
+  - intent: deny_finish_quote
+  - action: action_generate_quote
+
+- rule: Cancelar si no desea agregar el producto
+  steps:
+  - action: utter_ask_add_to_quote
+  - intent: deny
+  - action: utter_greet
+
